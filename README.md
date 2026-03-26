@@ -46,7 +46,7 @@ Week 10–12 ░░░░░░░░░░░░  AWS + MCP + Portfolio polish
 
 ## 📬 Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/rajasekaren-s-k)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/rajasekaren-s-k/)
 
 ---
 
