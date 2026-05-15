@@ -35,14 +35,22 @@ I'm on an intensive 12-week AI transformation journey — transitioning into AI 
 
 ---
 
-## 📈 12-Week Learning Journey
+## 🔮 Future Projects
 
-Week 1–3   ▓▓▓▓░░░░░░░░  Python + SQL foundations — here now
-Week 4–6   ░░░░░░░░░░░░  LangChain + RAG
-Week 7–9   ░░░░░░░░░░░░  AI Agents + LangGraph
-Week 10–12 ░░░░░░░░░░░░  AWS + MCP + Portfolio polish
-
----
+> Projects in the pipeline — each one designed to solve real-world problems at the intersection of AI, data, and enterprise systems.
+>
+> | # | Project | Tech Stack | What It Solves |
+> |---|---------|------------|----------------|
+> | 1 | 🧠 **AI Debate Club** | GPT-4o vs Claude, LLM-as-Judge | Multi-model reasoning & evaluation framework |
+> | 2 | 📊 **Financial Document Analyser** | Dual LLM, PDF parsing, RAG | Automated insight extraction from financial reports |
+> | 3 | 🔗 **AI Agent with Tool Use** | LangGraph + FastAPI | Autonomous agent with real-time tool orchestration |
+> | 4 | 🌐 **AWS Deployed ML API** | SageMaker, REST API, Docker | Production-grade ML model serving on cloud |
+> | 5 | 💬 **Customer Support Chatbot** | Fine-tuned LLM, LoRA, Fintech | Domain-specific AI support for financial services |
+>
+> > 💡 *Open to collaboration on any of these — reach out if you're building in this space.*
+> >
+> > ---
+> > 
 
 ## 📬 Let's connect
 
